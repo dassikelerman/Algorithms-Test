@@ -28,9 +28,6 @@ static void func1(int[] nums)
             end = i;
         }
     }
-
-    Console.WriteLine("Maximum sum: " + maxSum);
-    Console.Write("Subarray: ");
     for (int i = start; i <= end; i++)
         Console.Write(nums[i] + " ");
     Console.WriteLine();
